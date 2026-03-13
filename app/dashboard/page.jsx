@@ -436,7 +436,7 @@ export default function DashboardPage() {
     if (!t || !u) { router.push('/login'); return; }
     setToken(t);
     setUser(JSON.parse(u));
-  }, []);
+  }, [router]);
 
   const loadData = useCallback(async () => {
     if (!token) return;
